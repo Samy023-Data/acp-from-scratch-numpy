@@ -16,7 +16,7 @@
 
 ![Éboulis des valeurs propres et plan factoriel PC1 x PC2](images/acp_pluviometrie.png)
 
-> **Ce que ce graphique prouve :** L'implémentation manuelle en NumPy pur (`np.linalg.eigh`) compresse 12 variables mensuelles corrélées en 2 axes orthogonaux tout en conservant **91,6 %** de l'information totale (`PC1 = 64,3 %`, `PC2 = 27,3 %`). **Conclusion :** Le plan factoriel distingue clairement les stations à forte pluviométrie annuelle (axe PC1) de celles marquées par un contraste saisonnier hiver/été (axe PC2), et isole visuellement les profils atypiques.
+> L'implémentation manuelle en NumPy pur (`np.linalg.eigh`) compresse 12 variables mensuelles corrélées en 2 axes orthogonaux tout en conservant **91,6 %** de l'information totale (`PC1 = 64,3 %`, `PC2 = 27,3 %`). **Conclusion :** Le plan factoriel distingue clairement les stations à forte pluviométrie annuelle (axe PC1) de celles marquées par un contraste saisonnier hiver/été (axe PC2), et isole visuellement les profils atypiques.
 <!-- PORTFOLIO-HIGHLIGHTS:END -->
 
 
