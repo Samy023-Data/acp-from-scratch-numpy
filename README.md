@@ -1,5 +1,23 @@
 # ACP *from scratch* avec NumPy — Analyse pluviométrique
 
+<!-- PORTFOLIO-HIGHLIGHTS:START -->
+![Python](https://img.shields.io/badge/Python-NumPy%20Pur-013243?logo=numpy&logoColor=white) ![Math](https://img.shields.io/badge/Alg%C3%A8bre%20Lin%C3%A9aire-ACP%20from%20scratch-2563EB)
+
+## Chiffres clés (30 stations climatiques × 12 mois)
+
+| Axe principal | Inertie expliquée | Inertie cumulée |
+|---|---|---|
+| **PC1** *(niveau pluviométrique global)* | **64,3 %** | **64,3 %** |
+| **PC2** *(contraste saisonnier hiver/été)* | **27,3 %** | **91,6 %** |
+
+> Les **2 premiers axes factoriels** calculés manuellement via `np.linalg.eigh` restituent **91,6 % de la variance totale** des précipitations mensuelles.
+
+## Aperçu visuel (Éboulis des valeurs propres & Plan factoriel)
+
+![Éboulis des valeurs propres et plan factoriel PC1 x PC2](images/acp_pluviometrie.png)
+<!-- PORTFOLIO-HIGHLIGHTS:END -->
+
+
 Implémentation mathématique complète d'une **Analyse en Composantes Principales (ACP)** en Python uniquement avec **NumPy** (sans `scikit-learn`), illustrée d'abord sur une matrice d'exemple puis appliquée à un jeu de données pluviométriques de 30 stations en climat tempéré.
 
 ## Objectifs du projet
